@@ -1,0 +1,32 @@
+{
+  "name": "mindful-memories",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm:dev:server\" \"npm:dev:client\"",
+    "dev:server": "node --no-warnings server/index.js",
+    "dev:client": "vite --port 5173 --host 127.0.0.1",
+    "build": "vite build",
+    "preview": "vite preview",
+    "start": "node --no-warnings server/index.js",
+    "init-admin": "node --no-warnings server/scripts/initAdmin.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.5.0",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "lucide-react": "^1.84.0",
+    "multer": "^2.0.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.14.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.0",
+    "concurrently": "^9.1.2",
+    "vite": "^8.4.0"
+  }
+}
